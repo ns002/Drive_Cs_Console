@@ -30,6 +30,9 @@ The game features a procedurally generated road that moves toward the player. Th
 - Restart functionality after a collision.
 - Colored console graphics using Windows console features.
 
+### Known Bug
+- When the console window is too small to fit all content, either vertically or horizontally. Visual bugs can occur.
+
 ## Controls
 
 | Key | Action |
