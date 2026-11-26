@@ -11,7 +11,8 @@ The game was developed as a personal programming project to explore C#/.NET game
 <p align="center">
   <img width="240" alt="screenshot1" src="https://github.com/user-attachments/assets/c5f8523c-5893-4dcb-bc71-483ef641189b" />
   &nbsp;&nbsp;
-  <img width="240" alt="screenshot2" src="https://github.com/user-attachments/assets/0e553c4f-f4fd-4f52-b706-a207f3e009f1" />
+  <img width="240" alt="screenshot2" src="https://github.com/user-attachments/assets/6f5f3148-1b41-494a-a235-6c1d3575499a" />
+
 </p>
 
 ## Gameplay
@@ -52,8 +53,6 @@ Drive_Cs_Console is built using C# and the .NET platform, with additional Window
 | [System.Runtime.InteropServices](https://learn.microsoft.com/en-us/dotnet/api/system.runtime.interopservices) | Enables communication between C# and native Windows functions through platform interop. |
 | [System.Text](https://learn.microsoft.com/en-us/dotnet/api/system.text) | Provides `StringBuilder`, which is used to construct the console's rendered output. |
 | [Visual Studio](https://visualstudio.microsoft.com/) | The development environment used to write, build, and debug the project. |
-| [Git](https://git-scm.com/) | Version control for tracking changes to the source code. |
-| [GitHub](https://github.com/) | Hosts the publicly available source code and project repository. |
 
 ## Getting Started
 
