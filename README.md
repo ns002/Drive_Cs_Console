@@ -8,9 +8,11 @@ The game was developed as a personal programming project to explore C#/.NET game
 
 ## Screenshots
 
-<img width="718" height="930" alt="screenshot1" src="https://github.com/user-attachments/assets/c5f8523c-5893-4dcb-bc71-483ef641189b" />
-
-<img width="714" height="1092" alt="screenshot2" src="https://github.com/user-attachments/assets/0e553c4f-f4fd-4f52-b706-a207f3e009f1" />
+<p align="center">
+  <img width="240" alt="screenshot1" src="https://github.com/user-attachments/assets/c5f8523c-5893-4dcb-bc71-483ef641189b" />
+  &nbsp;&nbsp;
+  <img width="240" alt="screenshot2" src="https://github.com/user-attachments/assets/0e553c4f-f4fd-4f52-b706-a207f3e009f1" />
+</p>
 
 ## Gameplay
 
